@@ -1,3 +1,7 @@
+# -*- coding: UTF-8 -*-
+# author: winter
+# cython: language_level=3
+
 # %%
 from fastapi import FastAPI
 from pydantic import BaseModel

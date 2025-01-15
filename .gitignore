@@ -1,8 +1,9 @@
 node_modules
 target/
 build/
+release/
 yarn.lock
 Cargo.lock
-*.jpg
-*.png
 node_modules
+*.so
+*.c
