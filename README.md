@@ -17,7 +17,7 @@ podman run -itd --name enlightenment_teaching_nginx -p 8080:80 -v /root/tasks/en
 ma create -n paddle
 ma activate paddle
 ma install python=3.7 -c conda-forge
-pip install paddlepaddle paddleocr ipykernel fastapi pydantic base64 uvicorn gunicorn cython
+pip install paddlepaddle paddleocr ipykernel fastapi pydantic uvicorn gunicorn cython
 
 gunicorn -w 2 -k uvicorn.workers.UvicornWorker --timeout 600 --keep-alive 600 --limit-request-fields 262144 --limit-request-field_size 0 --graceful-timeout 600  -b 0.0.0.0:3664 ocr:app_fastapi
 ```
@@ -36,7 +36,11 @@ cd enlightenment_teaching/
 yarn build
 
 python setup.py build_ext --inplace
-mv ocr.*.so ./release
+mv ocr.*.so ./docker
 rm -rf ./build
 rm -rf ocr.c
+
+cd ./docker
+podman build -t enlightenment_teaching:latest .
+podman save -o enlightenment_teaching.tar enlightenment_teaching:latest
 ```

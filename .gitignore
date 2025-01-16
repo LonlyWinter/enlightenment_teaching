@@ -1,9 +1,10 @@
 node_modules
 target/
 build/
-release/
+html/
 yarn.lock
 Cargo.lock
 node_modules
+*.tar
 *.so
 *.c
