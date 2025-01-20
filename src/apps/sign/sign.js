@@ -1,7 +1,7 @@
 import React, { useState, useRef } from 'react';
 import { Button, Slider, notification } from 'antd';
 import SignatureCanvas from 'react-signature-canvas';
-import { ocr } from '../ocr';
+import { ocr } from '../server';
 import './sign.css';
 
 export const Signature = (props) => {
@@ -91,6 +91,7 @@ export const SignApp = (props) => {
     }
     const clear = () => {
         ref.current.clear();
+        set_ocr_data("");
     }
     console.log("ocr_data", ocr_data);
     return <>

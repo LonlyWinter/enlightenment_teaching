@@ -1,0 +1,13 @@
+POST http://localhost:3664/tss HTTP/1.1
+content-type: application/json
+
+{
+    "token": "winter_lonely@foxmail.com",
+    "lang": "en",
+    "text": "hello winter"
+}
+
+
+###
+GET http://localhost:3664/tss_result/tss.4806563088491161094.wav HTTP/1.1
+content-type: audio/x-wav

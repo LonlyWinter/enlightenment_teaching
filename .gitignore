@@ -1,10 +1,13 @@
 node_modules
+__pycache__/
 target/
 build/
 html/
+/data
 yarn.lock
 Cargo.lock
 node_modules
 *.tar
 *.so
 *.c
+*.wav
