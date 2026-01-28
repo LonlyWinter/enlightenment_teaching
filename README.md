@@ -1,5 +1,9 @@
 # Enlightenment Teaching
 
+启蒙教学
+1、英语朗读：上传英语课本截图，可以将内部的英语识别出来，点击对应段落可以朗读
+2、书写矫正：手写英文/中文并识别
+
 ## dev
 
 ### init
@@ -40,3 +44,12 @@ python setup.py build_ext --inplace
 
 
 ```
+
+
+## License
+
+[AGPLv3](./LICENSE)
+
+## Author
+
+winter <winter_lonely@foxmail.com>
